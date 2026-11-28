@@ -1,0 +1,63 @@
+# The Twilight Saga: Breaking Dawn – Part 1 (2011)
+
+Part of the [Outfit Library index](README.md). 38 women's looks, 19 men's.
+
+Ivory-and-lilac forest wedding (long-sleeve silk gown, lavender bridesmaid, champagne and gold guests), then tropical honeymoon whites and lingerie, then cozy grey knitwear for the pregnancy, against flannels and black V-necks for the wolves. Sheets: `~/dl/outfit_mining/films/Twilight_4_Breaking_Dawn_1_2011/` (sheet n covers 0:24 x (n-1) onward).
+- **Mauve top with braided straps** (Alice, 0:01:30): dusty mauve top with embroidered braid-trim straps, short choppy black pixie, warm wood-and-glass modern house.
+- **Brown leather jacket** (Bella, 0:02:00): cognac-brown leather moto jacket, dark top, long brown hair, glass-walled modern house entry.
+- **Violet scoop tee** (Bella, 0:03:00–0:07:00): violet-purple scoop-neck tee, long loose brown hair, small bedroom with green walls and string lights at night.
+- **All-white dream wedding guests** (wedding guests, dream, 0:08:00): every guest in white: white sleeveless cocktail dresses and white suits, aisle strewn with red rose petals, arch of white roses, dreamlike garden.
+- **Bare-back veil, dream** (Bella, dream, 0:08:30): long sheer tulle veil falling over a bare back, brown updo, white rose altar flanked by black-robed figures.
+- **Lavender satin robe** (Rosalie and Alice, 0:09:30–0:10:30): lavender satin dressing robes with ruffled lapels; Rosalie with long wavy honey-blonde hair, Alice with a black pixie; bridal getting-ready room.
+- **Grey knit robe-cardigan, getting ready** (Bella, 0:09:30–0:11:00): pale grey chunky-knit wrap cardigan worn as a robe, loose curled low updo with face-framing tendrils, bridal getting-ready room.
+- **Plum draped dress** (Renée, 0:10:00, 0:26:30): plum-eggplant draped V-neck dress with gathered shoulders, short layered curly brown hair, bridal room and evening forest reception.
+- **Champagne strapless guest dress** (Jessica, 0:11:30, 0:28:30): strapless pale gold satin dress, long wavy brown hair, seated in a forest wedding under hanging white wisteria.
+- **Strapless dress + glasses** (Angela, 0:11:30, 0:28:30): strapless champagne-tan dress, dark-rimmed glasses, long dark hair, forest wedding guest rows.
+- **The wedding gown** (Bella, 0:13:00–0:28:00): ivory silk crepe column gown with long sheer sleeves, a wide V/boat neckline, a deep open back of sheer lace closed by a long row of covered buttons, long train; floor-length cathedral veil fixed with an ornate pearl-and-crystal filigree comb in a soft low curled updo; white rose bouquet; walking a mossy forest aisle under curtains of white wisteria and ferns.
+- **Lilac sequined bridesmaid gown** (Alice, 0:16:30–0:21:00): lilac-purple beaded and sequined V-neck gown with feathery shoulder detail and a low open back, small drop earrings, sleek black pixie, evening forest reception with strings of fairy lights.
+- **Blonde curls + pale gown** (Rosalie, 0:16:00): big tousled honey-blonde curls, pale pastel gown, forest wedding ceremony.
+- **Dark grey guest dress + pendant** (Quileute wedding guest, 0:17:00): long straight black hair, dark grey sleeveless dress, silver pendant necklace, candlelit forest reception.
+- **Bronze pleated dress** (wedding guest, 0:17:30): olive-bronze pleated draped knee dress, dark hair up, evening reception with fairy lights.
+- **Blush one-shoulder sheath** (Denali cousin, 0:17:30): blush-nude one-shoulder fitted short sheath dress, strawberry-blonde hair up, forest reception.
+- **Gold sleeveless + platinum hair** (Denali cousins, 0:17:30): one in a gold sleeveless dress with a curly blonde updo, one in a nude dress with long straight platinum hair, evening forest reception.
+- **Silver beaded gown, tearful** (Denali cousin, 0:18:00): silver-grey beaded gown, curly blonde updo, drop earrings, teary eyes, fairy-lit forest reception.
+- **Mustard chiffon toast dress** (Jessica, 0:19:00): mustard-ochre chiffon draped knee dress, long brown waves, giving a toast at a microphone beside a black grand piano, fairy lights.
+- **Ivory camisole + pencil skirt** (Bella, 0:29:30–0:33:00): ivory silk camisole top, fitted cream pencil skirt with a thin black belt, long loose brown hair, Rio street party then a candlelit tropical villa bedroom with gauzy curtains.
+- **Rio street party crowd** (partygoers, 0:30:00): bright tank tops and camisoles, loose curly dark hair, packed nighttime street festival.
+- **Oversized white shirt in the jungle** (Bella, 0:42:30): oversized white button shirt worn open over a white top, bare legs, long brown hair, lush green jungle. Skimpy: last step only (order rule).
+- **Teal sweater by the sea** (Bella, 0:43:00): teal-blue soft knit sweater, long brown hair blowing, bright tropical bay.
+- **Pale lace babydoll** (Bella, 0:43:30–0:44:30): pale ivory-blue lace babydoll nightie with thin straps, tousled hair, rumpled white bed in the villa. Skimpy: last step only (order rule).
+- **Grey tank + denim shorts on the couch** (Bella, 0:47:00): grey tank top, short denim shorts, pulling on a burgundy knit sweater, bare legs, white couch with rust cushions. Skimpy: last step only (order rule).
+- **White henley over blue lace + shorts** (Bella, 0:49:00–0:53:00): white long-sleeve henley thermal unbuttoned over a blue lace bra-cami, short white shorts, barefoot, warm wood villa with shutters. Skimpy: last step only (order rule).
+- **Ochre top + bead necklace** (Kaure, housekeeper, 0:54:00): ochre-orange top, long straight black hair, beaded necklace, villa bedroom.
+- **Plaid flannel on the beach** (Leah, 0:46:00): plaid flannel shirt, dark hair pulled back, grey stony beach.
+- **Long grey cardigan + leggings, pregnant** (Bella, 1:01:30–1:15:00): long dark-grey knit cardigan over a grey top and heather-grey leggings, sunken pale face, curled on a couch with a patchwork blanket, then a reclined medical chair in a glass-walled modern house.
+- **Black top + wavy blonde** (Rosalie, 0:58:00–1:17:30, 1:37:30): black fitted top, long wavy honey-blonde hair, glass house living room by the piano.
+- **Teal top in the forest** (Esme, 1:13:30): teal-blue top, long straight brown hair, soft smile, green forest.
+- **Blunt bob + teal tee** (Leah, 1:09:30–1:11:30): blunt jaw-length black bob, teal-blue tee, forest edge by a river at dusk.
+- **Chunky brown cardigan** (Bella, 1:17:00–1:20:00): oversized chunky brown knit cardigan, sipping from a straw, long tangled hair, modern living room.
+- **Navy knit tunic** (Bella, 1:21:00–1:23:30): navy-blue soft knit tunic sweater, phone at her ear, long brown hair, glass house living room.
+- **Navy blouse** (Esme, 1:20:00): navy-blue blouse, dark hair, open-plan kitchen.
+- **Burgundy cap-sleeve blouse** (Alice, 1:29:00–1:29:30): burgundy cap-sleeve blouse with gathered neckline, black pixie, small stud earrings, warm lamp-lit living room.
+- **Pale blue pintuck tunic** (Bella, 1:29:30): pale powder-blue pintucked henley tunic, hair in a messy low bun, hand on pregnant belly, lamp-lit living room.
+- **Cream sweater, young mother** (young Renée, memory, 1:44:00): cream knit sweater, long brown hair, holding a baby, vintage-toned hallway.
+Men's looks (any character; also adapt to women):
+- **Grey tee + cargo shorts** (Jacob, 0:00:30): charcoal tee, khaki cargo shorts, short black hair, storming off a red wooden house porch.
+- **Navy button shirt** (Edward, 0:04:00–0:07:00): dark navy button-up shirt, messy bronze hair, small bedroom with string lights.
+- **Ivory dream suit** (Edward, dream, 0:08:00–0:08:30): ivory-white suit, standing under a white rose arch.
+- **Grey suit + blue shirt** (Mike, 0:11:30, 0:28:30): grey suit, light blue shirt, striped tie, blond hair, forest wedding guest.
+- **Father-of-the-bride tux** (Charlie, 0:13:00–0:14:00, 1:43:30): classic black tuxedo, white pleated shirt, black bow tie, white rose boutonniere, mustache, forest aisle.
+- **Groom's tux** (Edward, 0:14:00–0:27:30): black tuxedo with velvet lapels, white shirt, white bow tie, white rose boutonniere, white pocket square, forest altar then fairy-lit reception.
+- **Black suit + ivory tie** (Emmett, 0:16:00–0:18:30): black suit, ivory shirt and ivory satin tie, short dark hair, champagne flute, forest reception.
+- **Tux + ivory bow tie** (Jasper, 0:16:30): black tux with ivory bow tie, wavy honey hair, forest wedding.
+- **Open white shirt** (Jacob, 0:22:00–0:25:00): white button shirt with open collar, dark trousers, short black hair, dark forest edge of the reception.
+- **Lavender rolled sleeves** (Edward, 0:30:30–0:33:00): periwinkle-lavender button shirt with sleeves rolled, dark trousers, tropical villa at night.
+- **Grey tee lounging** (Edward, 0:41:30): soft grey tee, plaid lounge pants, arm behind head on a rumpled white bed.
+- **Red plaid flannel on the beach** (Jacob, 0:45:30–0:46:00): red and navy plaid flannel shirt, short black hair, grey stony beach.
+- **Brown leather jacket in the woods** (Jacob, 1:00:00–1:01:00): brown leather jacket over a dark shirt, khaki pants, forest.
+- **Black V-neck** (Jacob, 1:07:30–1:12:00): fitted black V-neck tee, short black hair, forest and by a fireplace.
+- **Plaid hooded shirt** (Seth, 1:08:00): grey plaid hooded flannel over a white tee, forest.
+- **Charcoal suit** (Carlisle, 0:59:00): charcoal suit jacket over a dark shirt, slicked blond hair, living room with grand piano.
+- **Blue chambray shirt** (Edward, 1:20:30–1:35:30): faded blue chambray button-up, messy bronze hair, modern living room then a dim operating room.
+- **Striped cardigan, young father** (young Charlie, memory, 1:44:00): grey and white striped shawl cardigan, dark hair, vintage-toned hallway.
+- **Black throne-room suit** (Volturi elder, 1:48:00): black suit and dark shirt, long blond hair, lounging on a carved throne in a stone hall lit by a single lamp (vampire).

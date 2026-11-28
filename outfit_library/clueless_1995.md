@@ -1,0 +1,62 @@
+# Clueless (1995)
+
+Part of the [Outfit Library index](README.md). 48 women's looks, 8 men's.
+
+Mid-90s Beverly Hills high school: matching plaid suits, knee socks, baby tees, slip dresses over tees, headbands, berets, grunge flannel. Sheets: `~/dl/outfit_mining/films/Clueless_1995/` (sheet n covers 0:24 x (n-1) onward).
+- **Yellow plaid suit** (Cher, 0:01:30–0:07:00): yellow-and-black tartan blazer and matching short pleated skirt over a yellow cardigan and white top, long straight blonde hair loose, white Jeep, school hallway with a flip phone.
+- **Yellow cardigan, class debate** (Cher, 0:04:30–0:05:00): buttoned bright yellow cardigan over a white top, long straight blonde hair, blackboard behind.
+- **Striped top hat + plaid** (Dionne, 0:03:00–0:03:30): black-and-white striped top hat with a red rose and a black band, green tartan jacket over a white collared shirt, long braids. [Black hair]
+- **Sheer smoke shirt at home** (Cher, 0:07:30–0:09:00): sheer gray-brown mesh button shirt over a fitted gray top, short black skirt, hair loose, white mansion living room.
+- **Red-yellow plaid jacket** (Cher, 0:10:30): red, yellow and black tartan jacket over a yellow fitted top, gold chain necklace, hair loose with a side part.
+- **Flowered hat + striped beanie** (Cher & Dionne, 0:11:00): Cher in a black brimmed hat with purple flowers; Dionne in a red, yellow and black striped knit beanie over long braids [Black hair].
+- **Beret + pinstripes** (Cher, 0:14:00–0:14:30): black wool beret, black pinstripe blazer over a white collared blouse, short black skirt, hair long and straight.
+- **Red sweater vest + red mini** (Cher, 0:17:00–0:18:30): red knit sweater vest over a white long-sleeve collared shirt, red miniskirt, red headband, long straight blonde hair, school quad.
+- **Royal blue tee + choker** (Dionne, 0:17:00–0:18:30): fitted royal blue short-sleeve top, black choker, long braids. [Black hair]
+- **Red tartan mini + thigh socks** (Cher, 0:19:30): red-and-black tartan mini dress, black over-the-knee socks, sunglasses, a soda bottle in hand, school corridor.
+- **White sweater + black mini** (Cher, 0:20:00): fitted white sweater, short black skirt, hair loose, wood-paneled office.
+- **Slip top over a tee** (Cher, 0:21:00–0:22:30): black spaghetti-strap top layered over a white T-shirt, short black skirt, hair loose, tennis courts.
+- **Bandana + star tee** (Dionne, 0:20:30–0:21:30): white-and-black paisley bandana tied over the head, black-and-white top with a white star, choker, braids. [Black hair]
+- **Grunge new girl** (Tai, 0:21:30–0:26:30): red-and-white flannel shirt open over a black graphic tee, dark auburn curly hair in pigtails or loose, a binder hugged to her chest; earlier a black-and-white vertical striped top with a red star.
+- **Burgundy baby-doll** (Cher, 0:23:00–0:26:00): fitted burgundy short-sleeve mini dress, dark headband, long straight hair, outdoor cafeteria.
+- **Black jacket + neon stripes** (Dionne, 0:23:00–0:26:30): black jacket over a hot pink and yellow striped top, black headband, braids. [Black hair]
+- **Hair in rollers** (Tai, 0:26:30): curly hair pinned in colorful rollers, red flannel shirt, being given lipstick.
+- **Gray plaid slip mini** (Cher, 0:27:00–0:28:30): gray-and-black plaid sleeveless mini dress, hair loose, marble kitchen by the fire.
+- **Workout crop + flannel at waist** (Tai, 0:27:00–0:28:30): gray crop top, gray bike shorts, plaid flannel tied around the waist, white sneakers. Skimpy: last step only (order rule).
+- **Makeover preppy** (Tai, 0:29:00–0:31:00): dark green cardigan over a light gray tee with a white collar, curly hair half pulled up, a red rose in hand.
+- **Argyle vest + light blue shirt** (Cher, 0:29:00–0:30:30): light blue long-sleeve shirt under a fair-isle/argyle sweater vest, purple binder, hair loose with a hair clip, a camera.
+- **Peter Pan collar dress** (Dionne, 0:29:30–0:30:00): burgundy knit dress with a big white pointed collar, white headband, braids. [Black hair]
+- **Red party mini + feather wrap** (Cher, 0:33:30–0:44:30): red square-neck spaghetti-strap mini dress, a black-and-red feather-trimmed jacket or boa wrap at night, blonde hair in a high bun, Christmas-light house party.
+- **Burgundy ribbon dress** (Tai, 0:33:30): burgundy short-sleeve dress with a pink ribbon tie at the waist, party.
+- **Red plaid at the party** (Tai, 0:37:30): red tartan jacket over a red-and-black striped top, curly hair, string lights.
+- **All-black, black headband** (Cher, 0:46:00–0:47:00): black top, black headband, black choker, long straight hair, diner booth.
+- **White baby tee + pearls** (Cher, 0:47:30–0:49:30): plain white T-shirt, pearl choker and pearl drop earrings, hair half-up, classroom.
+- **Red military jacket + dollar cap** (Amber, 0:49:30): bright red double-breasted jacket with gold buttons over a striped top, red cap with a gold dollar-sign badge, auburn bob.
+- **Half-up red bow** (Cher, 0:50:00–0:50:30): black spaghetti-strap top, hair half-up with a red bow, holding lilies.
+- **Valley party white tank** (Cher, 0:54:00–0:57:00): plain white tank top, light skirt, hair loose, warehouse rave.
+- **Tied shirt + denim shorts** (Tai, 0:55:30–0:58:00): pale pink-white shirt knotted over a pink top, denim shorts, curly hair.
+- **Lavender knit, low ponytail** (Cher, 0:59:30–1:00:30): lavender sweater, hair in a low ponytail with a purple scrunchie.
+- **Pink jacket at the vanity** (Cher, 1:02:00): pink jacket, hair half-up; Dionne beside her in a pale blue fitted tee and white headband [Black hair].
+- **Red slip dress date** (Cher, 1:03:00–1:04:30): red slip mini dress with thin straps, hair loose, pool at night.
+- **Crochet cap + beaded choker** (Dionne & Cher, 1:06:00–1:07:30): Dionne in a white crochet skullcap over braids [Black hair]; Cher in a white top with a turquoise beaded choker, convertible on the freeway.
+- **Sage mini dress at the mall** (Cher, 1:08:00–1:08:30): pale sage-green short-sleeve mini dress, hair loose, mall atrium.
+- **Tiara + sparkly mint** (Amber, 1:10:00): pale mint sparkly top, small tiara, auburn hair in a half-up, lunch table.
+- **White tee + plaid skirt at home** (Cher, 1:11:30): white T-shirt, plaid skirt, hair loose, kitchen.
+- **All-white lace** (Cher, 1:12:30–1:14:30): sheer white long-sleeve blouse, white lace layered mini skirt, white knee socks, white shoes, hair loose.
+- **Lilac plaid jacket** (Tai, 1:15:30–1:17:00): lilac-and-gray plaid jacket over a pink top, curly brown hair, choker.
+- **Pink cami over white tee** (Cher, 1:19:30): pink spaghetti-strap camisole layered over a white T-shirt, hair loose, white sofa.
+- **Pink flannel** (Cher, 1:20:00): pink-and-white plaid flannel shirt, hair loose.
+- **Pink cardigan** (Cher, 1:21:30–1:23:00): pink cardigan over a white top, long necklace, tennis racket and pillow in hand.
+- **Pink teacher look** (Miss Geist, 1:22:00): pink blazer over a white blouse, pink floral skirt, curly dark hair, glasses.
+- **Striped polo + braids** (Tai, 1:25:30): blue-and-white striped polo, hair in two braids; Cher in a pale pink long-sleeve top.
+- **White eyelet top** (Cher, 1:26:30–1:30:00): white eyelet lace cardigan over a white lace top, hair loose.
+- **Wedding guest pinks** (Cher, Dionne & Tai, 1:31:00): Cher in a pink dress, hair half-up; Dionne in pink with small flowers in her hair [Black hair]; Tai in pale blue, garden wedding with a pink aisle.
+- **Short bride** (Miss Geist, 1:32:00): white long-sleeve wedding dress, white flower fascinator with a short veil.
+Men's looks (any character; also adapt to women):
+- **Amnesty tee + leather** (Josh, 0:08:00–0:09:00): white T-shirt with red print, dark leather jacket, short dark hair.
+- **Olive shirt over a white tee** (Josh, 0:51:00–1:00:30): olive-green button-up shirt open over a white tee, rolled sleeves.
+- **Gray flannel over gray tee** (Josh, 1:26:30–1:29:30): gray plaid flannel shirt over a gray T-shirt.
+- **Striped shirt + loose tie** (Mel, 0:51:00–0:53:30): white-and-blue striped dress shirt, loosened patterned tie, reading glasses.
+- **Retro rat-pack** (Christian, 1:04:30): brown patterned jacket over a fitted gray tee, brown belt, slicked dark hair; at the party a charcoal shawl-collar cardigan (0:37:00–0:41:00).
+- **Beanie + white hoodie** (Murray, 1:05:30–1:07:00): black knit skullcap, white zip hoodie, driver's seat.
+- **Skater flannel** (Travis, 0:24:00): blue-gray flannel shirt over a light tee, long shaggy hair.
+- **Tweedy teacher** (Mr. Hall, 0:04:00): brown suit jacket, white shirt, dark tie, bald.
