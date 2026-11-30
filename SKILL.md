@@ -1,6 +1,6 @@
 ---
 name: airbudd_plays_with_dolls
-description: Turn a headshot into realistic character refs (full body, retail setting, prop, pose sheet, expression sheet) with Codex gpt-image-2, usually women but men too. Use when the user says "airbudd_plays_with_dolls" (formerly "bad_bitchifier") or asks for a character ref / pose sheet from a headshot.
+description: Turn a headshot into realistic character refs (full body, retail setting, prop, pose sheet, expression sheet) with Codex gpt-image-2, usually women but men too. Use when the user says "airbudd_plays_with_dolls" or asks for a character ref / pose sheet from a headshot.
 ---
 
 # airbudd_plays_with_dolls

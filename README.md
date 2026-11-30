@@ -4,8 +4,7 @@ AirBudd's desktop app and workflow for turning one headshot into a set of realis
 character out in the world holding something, a 12-pose contact sheet, and an expression sheet. The refs are what video models (SlopCannon,
 etc.) need to keep a character on-model across many shots.
 
-It started as a ChatGPT image workflow and now runs as a Claude Code skill on top of Codex's image generator. It was
-formerly called `bad_bitchifier`.
+It started as a ChatGPT image workflow and now runs as a Claude Code skill on top of Codex's image generator.
 
 ## What it's for
 - Making **character refs** for music videos and parody shorts: one consistent face across many outfits, places and poses.
