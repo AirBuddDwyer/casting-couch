@@ -87,4 +87,6 @@ Describe outfits in words; never feed an actress's frame in as a reference (her 
 | `location_library.md` | where to send them: grocery stores, fast food, gas stations, big-box retail, fun spots, plus themed worlds for costumes, each with props |
 | `outfit_library/` | the outfit prompts: `README.md` index (films by vibe/era, look counts), then one file per film/show with timestamps |
 | `hairstyle_library.md` | the hairstyle prompts, by hair type and by film, with hair-type notes and the [Black hair] tags |
+| `app/hair_audition.py` | CLI batch audition: render a character through every style in the Hairstyle Library with contact sheets (reusable prep cache) |
+| `app/outfit_marathon.py` | CLI batch marathon: render a character through every full-body outfit in the Outfit Library with `prompts.json` (openable via "Load run…") and contact sheets |
 | `SKILL.md` | the Claude Code skill. Copy the folder to `~/.claude/skills/airbudd_plays_with_dolls/` to install it; then say "airbudd_plays_with_dolls" in a session. |
