@@ -47,8 +47,9 @@ code in `app/`, PyQt6, no extra installs on Omarchy/Arch with `python-pyqt6`).
 - **Hair:** any group/style from the Hairstyle Library (or random from a group), plus an optional color; or keep current hair.
 - **Places:** a category ("any grocery store", "any fast food place"...) or one specific place; each look goes somewhere
   different, with a prop from the library.
-- **Steps & Generator:** upscale (auto-ticked under 1500 px), hair restyle, full body per look, place + prop, 12-pose sheet, expression sheet; selectable generator backend: **Codex (`gpt-image-2`)** or **Google (Antigravity / `agy`)**.
-- **Preview prompts** shows the exact plan; **Generate** runs it one image at a time on the selected free CLI backend, shows each image as
+- **Steps & Generator:** upscale (auto-ticked under 1500 px), hair restyle, full body per look, place + prop, 12-pose sheet, expression sheet; selectable generator backend: **Codex (`gpt-image-2`)**, **Google (Antigravity / `agy`)** or **Nano Banana 3** (`gemini-nano-banana-3` through the Gemini API; paid, needs a key in `GEMINI_API_KEY` or `~/.config/gemini/api_key`).
+- **Resolution** (Nano Banana 3 only): 1K draft (~$0.034), 2K (~$0.05, the default) or 4K (~$0.11). SlopCannon shrinks reference images to 2048 px on the long side, so 2K is the most it uses. Codex and Google pick their own size.
+- **Preview prompts** shows the exact plan; **Generate** runs it one image at a time on the selected backend, shows each image as
   it lands, and stops after two failures in a row (usually a quota limit or filter refusal). Output goes to
   `~/Documents/characters/<name>/casting_couch_<date>_<time>/` with `prompts.json`; nothing is overwritten.
 

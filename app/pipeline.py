@@ -17,12 +17,20 @@ import time
 import unicodedata
 from dataclasses import dataclass, field
 
-# cross-platform image generator wrapper (Windows/macOS/Linux): Codex CLI or Google Antigravity CLI (`agy`)
+# cross-platform image generator wrapper (Windows/macOS/Linux): Codex CLI, Google Antigravity CLI (`agy`), or Nano Banana 3 (Gemini API)
 GEN = [sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "imagegen.py")]
 BACKENDS = {
     "codex": "Codex (gpt-image-2)",
     "google": "Google (Antigravity / agy)",
+    "nanobanana": "Nano Banana 3 (Gemini API)",
 }
+# Nano Banana output size (imagegen.py --image-size); Codex and Google pick their own. SlopCannon shrinks references to 2048 px on the long side.
+IMAGE_SIZES = {
+    "1K": "1K draft (~$0.034)",
+    "2K": "2K (~$0.05, what SlopCannon uses)",
+    "4K": "4K (~$0.11, SlopCannon shrinks it to 2K)",
+}
+DEFAULT_IMAGE_SIZE = "2K"
 STEP_ASPECT = {
     "upscale": "1:1",
     "complexion": "1:1",
@@ -144,7 +152,8 @@ class Plan:
     mood: str = "Content / calm"   # a MOODS key or RANDOM_MOOD
     intensity: int = 3
     complexion: str = ""    # a COMPLEXIONS key, or "" to keep the headshot's
-    backend: str = "codex"  # a BACKENDS key: "codex" | "google"
+    backend: str = "codex"  # a BACKENDS key: "codex" | "google" | "nanobanana"
+    image_size: str = DEFAULT_IMAGE_SIZE  # an IMAGE_SIZES key; only Nano Banana uses it
     start: dict = None      # continue from an existing image: {"step", "path", "meta"}
     jobs: list = field(default_factory=list)
 
@@ -315,7 +324,7 @@ def build(plan: Plan):
 def save_plan(plan: Plan):
     os.makedirs(plan.out_dir, exist_ok=True)
     with open(os.path.join(plan.out_dir, "prompts.json"), "w", encoding="utf-8") as f:
-        json.dump({"name": plan.name, "backend": plan.backend, "headshot": plan.headshot,
+        json.dump({"name": plan.name, "backend": plan.backend, "image_size": plan.image_size, "headshot": plan.headshot,
                    "body": plan.body.words(plan.man),
                    "hair": plan.hair.name if plan.hair else None, "kind": plan.kind,
                    "started_from": (plan.start or {}).get("path"),
@@ -377,15 +386,16 @@ def _link(src, dst):
         shutil.copy2(src, dst)
 
 
-def _cache_lookup(job, backend="codex"):
+def _cache_lookup(job, backend="codex", image_size=DEFAULT_IMAGE_SIZE):
     """(cached path or None, key). An image that is already an upscale result is never upscaled again."""
     os.makedirs(CACHE, exist_ok=True)
     if job.step == "upscale":
         done = os.path.join(CACHE, "upscaled.txt")
         if os.path.exists(done) and _sha(job.images[0]) in open(done).read().split():
             return job.images[0], None
-    # Keep Codex cache keys backward-compatible; namespace other backends so Codex and Google prep images never collide.
-    prefix = "" if backend == "codex" else f"{backend}\0"
+    # Keep Codex cache keys backward-compatible; namespace other backends so Codex and Google prep images never collide,
+    # and Nano Banana's by size so a 1K draft is never reused for a 2K run.
+    prefix = "" if backend == "codex" else f"{backend}\0" + (f"{image_size}\0" if backend == "nanobanana" else "")
     h = hashlib.sha256((prefix + job.step + "\0" + job.prompt).encode())
     for i in job.images:
         h.update(_sha(i).encode())
@@ -402,7 +412,7 @@ def _cache_store(job, key):
             f.write(_sha(job.output) + "\n")
 
 
-def run_job(job: Job, stop_check=lambda: False, backend="codex"):
+def run_job(job: Job, stop_check=lambda: False, backend="codex", image_size=DEFAULT_IMAGE_SIZE):
     """Runs imagegen.py for one job. Returns (ok, message). Never overwrites (skips if the output exists)."""
     if os.path.exists(job.output) and os.path.getsize(job.output) > 0:
         return True, "exists, skipped"
@@ -411,12 +421,14 @@ def run_job(job: Job, stop_check=lambda: False, backend="codex"):
         return False, f"input missing: {os.path.basename(missing[0])}"
     key = None
     if job.step in CACHE_STEPS:
-        hit, key = _cache_lookup(job, backend=backend)
+        hit, key = _cache_lookup(job, backend=backend, image_size=image_size)
         if hit:
             os.makedirs(os.path.dirname(job.output), exist_ok=True)
             _link(hit, job.output)
             return True, "already upscaled, reused" if key is None else "cached, reused"
     cmd = GEN + ["--backend", backend, "--prompt", job.prompt, "--output", job.output]
+    if backend == "nanobanana":
+        cmd += ["--image-size", image_size]
     aspect = STEP_ASPECT.get(job.step, "")
     if aspect:
         cmd += ["--aspect", aspect]

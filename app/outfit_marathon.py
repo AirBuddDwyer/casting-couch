@@ -198,6 +198,7 @@ def build_or_load_plan(args, out_dir):
         intensity=args.intensity,
         complexion="",
         backend=args.backend,
+        image_size=args.image_size,
     )
     P.build(plan)
 
@@ -278,10 +279,12 @@ def make_contact_sheets(out_dir):
     return len(imgs)
 
 
-def run_one(job, backend="codex", timeout_s=240):
+def run_one(job, backend="codex", timeout_s=240, image_size=P.DEFAULT_IMAGE_SIZE):
     if os.path.exists(job.output) and os.path.getsize(job.output) > 0:
         return True, "exists", ""
     cmd = P.GEN + ["--backend", backend, "--prompt", job.prompt, "--output", job.output, "--aspect", "2:3"]
+    if backend == "nanobanana":
+        cmd += ["--image-size", image_size]
     for img in job.images:
         cmd += ["--image", img]
     t0 = time.time()
@@ -329,7 +332,8 @@ def main():
     ap.add_argument("--build", default="", help="Build override (blank = derived from height/weight)")
     ap.add_argument("--mood", default="Happy")
     ap.add_argument("--intensity", type=int, default=3)
-    ap.add_argument("--backend", default="codex", choices=("codex", "google"))
+    ap.add_argument("--backend", default="codex", choices=("codex", "google", "nanobanana"))
+    ap.add_argument("--image-size", default=P.DEFAULT_IMAGE_SIZE, choices=tuple(P.IMAGE_SIZES), help="Nano Banana image size (default 2K)")
     ap.add_argument("--limit", type=int, default=0, help="Stop after N newly generated images (0 = run all)")
     ap.add_argument("--sheet-every", type=int, default=25, help="Rebuild contact sheets every N new images")
     ap.add_argument("--timeout", type=int, default=240, help="Per-image timeout in seconds")
@@ -418,12 +422,12 @@ def main():
                 log(f"Weekly Codex quota exhausted ({w}); stopping cleanly.")
                 break
 
-        ok, msg, raw = run_one(j, backend=args.backend, timeout_s=args.timeout)
+        ok, msg, raw = run_one(j, backend=args.backend, timeout_s=args.timeout, image_size=args.image_size)
         if not ok and not QUOTA_RE.search(raw) and not FILTER_RE.search(raw) and not STOP_REQUESTED:
             # One quick retry for transient glitches
             log(f"RETRY [{idx}/{total}] {bn} ({j.label}): {msg}")
             time.sleep(8)
-            ok, msg, raw = run_one(j, backend=args.backend, timeout_s=args.timeout)
+            ok, msg, raw = run_one(j, backend=args.backend, timeout_s=args.timeout, image_size=args.image_size)
 
         if ok:
             new_ok += 1
@@ -456,7 +460,7 @@ def main():
                 state = "stopped"
                 break
             # Retry once after cooldown
-            ok2, msg2, raw2 = run_one(j, backend=args.backend, timeout_s=args.timeout)
+            ok2, msg2, raw2 = run_one(j, backend=args.backend, timeout_s=args.timeout, image_size=args.image_size)
             if ok2:
                 new_ok += 1
                 consec_fails = 0

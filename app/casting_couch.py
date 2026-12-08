@@ -54,9 +54,9 @@ class Worker(QThread):
     progress = pyqtSignal(int, object, str)   # ok is None while running
     finished_all = pyqtSignal(str)
 
-    def __init__(self, jobs, backend="codex"):
+    def __init__(self, jobs, backend="codex", image_size=P.DEFAULT_IMAGE_SIZE):
         super().__init__()
-        self.jobs, self.backend, self.stop = jobs, backend, False
+        self.jobs, self.backend, self.image_size, self.stop = jobs, backend, image_size, False
 
     def run(self):
         fails = 0
@@ -66,7 +66,7 @@ class Worker(QThread):
                 return
             self.progress.emit(i, None, "running")
             try:
-                ok, msg = P.run_job(j, backend=self.backend)
+                ok, msg = P.run_job(j, backend=self.backend, image_size=self.image_size)
             except Exception as e:  # never let a worker error take the window down
                 ok, msg = False, f"error: {e}"
             j.done, j.ok = True, ok
@@ -228,7 +228,7 @@ class Main(QMainWindow):
         for b in (self.preview_btn, self.go_btn, self.stop_btn, self.prompts_btn, self.open_btn, self.load_btn):
             bar.addWidget(b)
         rv.addLayout(bar)
-        self.status = QLabel("Pick a headshot to start. Select Codex or Google under Steps (~1 min per image).")
+        self.status = QLabel("Pick a headshot to start. Select Codex, Google, or Nano Banana 3 under Steps.")
         self.status.setWordWrap(False)   # one line; the full story is in the log
         self.status.setSizePolicy(QSizePolicy.Policy.Ignored, QSizePolicy.Policy.Preferred)
         rv.addWidget(self.status)
@@ -303,7 +303,8 @@ class Main(QMainWindow):
                 "place_kind": self.cat.currentText(), "place": self.loc.currentText(),
                 "mood": self.mood.currentText(), "intensity": self.intensity.value(),
                 "upscale": self.s_up.isChecked(), "poses": self.s_poses.isChecked(), "expressions": self.s_expr.isChecked(),
-                "backend": self.backend.currentData() or "codex"}
+                "backend": self.backend.currentData() or "codex",
+                "image_size": self.image_size.currentData() or P.DEFAULT_IMAGE_SIZE}
 
     def write_state(self, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -373,6 +374,9 @@ class Main(QMainWindow):
         bi = self.backend.findData(st.get("backend", "codex"))
         if bi >= 0:
             self.backend.setCurrentIndex(bi)
+        si = self.image_size.findData(st.get("image_size", P.DEFAULT_IMAGE_SIZE))
+        if si >= 0:
+            self.image_size.setCurrentIndex(si)
         if st.get("headshot") and os.path.exists(st["headshot"]):
             self.name.setText("")
             self.shot.set(st["headshot"])   # also re-guesses upscale from the image size
@@ -632,9 +636,20 @@ class Main(QMainWindow):
         self.backend = QComboBox()
         for k, label in P.BACKENDS.items():
             self.backend.addItem(label, k)
-        self.backend.setToolTip("Choose which local CLI generates the images: Codex (gpt-image-2) or Google (Antigravity / agy)")
+        self.backend.setToolTip("Choose the image generator: Codex (gpt-image-2), Google (Antigravity / agy), or Nano Banana 3 (Gemini API, ~$0.05 per 2K image)")
         lay.addWidget(QLabel("Generator"), 1, 0)
         lay.addWidget(self.backend, 1, 1, 1, 2)
+        self.image_size = QComboBox()
+        for k, label in P.IMAGE_SIZES.items():
+            self.image_size.addItem(label, k)
+        self.image_size.setCurrentIndex(self.image_size.findData(P.DEFAULT_IMAGE_SIZE))
+        self.image_size.setToolTip("Nano Banana image size. SlopCannon shrinks references to 2048 px, so 2K is the most it uses; "
+                                   "1K is a cheaper draft. Codex and Google choose their own size.")
+        lay.addWidget(QLabel("Resolution"), 2, 0)
+        lay.addWidget(self.image_size, 2, 1, 1, 2)
+        self.backend.currentIndexChanged.connect(
+            lambda _=None: self.image_size.setEnabled(self.backend.currentData() == "nanobanana"))
+        self.image_size.setEnabled(self.backend.currentData() == "nanobanana")
         return g
 
     # ---------- data refresh ----------
@@ -869,6 +884,7 @@ class Main(QMainWindow):
                       shots, self.s_up.isChecked(), bool(places), self.s_poses.isChecked(), self.s_expr.isChecked(),
                       complexion=self.complexion.currentData() or "",
                       backend=self.backend.currentData() or "codex",
+                      image_size=self.image_size.currentData() or P.DEFAULT_IMAGE_SIZE,
                       start={"step": st["step"], "path": st["path"], "meta": meta} if st else None)
         P.build(plan)
         return plan
@@ -876,7 +892,8 @@ class Main(QMainWindow):
     def show_plan(self, plan):
         lines = [f"Character: {plan.name} ({plan.kind}), body: {plan.body.words(plan.man)}",
                  f"Hair: {plan.hair.name if plan.hair else 'keep current'}" + (f", {plan.hair_color}" if plan.hair_color else ""),
-                 f"Generator: {P.BACKENDS.get(plan.backend, plan.backend)}",
+                 f"Generator: {P.BACKENDS.get(plan.backend, plan.backend)}"
+                 + (f", {plan.image_size}" if plan.backend == "nanobanana" else ""),
                  f"Output: {plan.out_dir}"]
         if plan.start:
             lines.append(f"Continuing from: {plan.start['path']} ({plan.start['step']}); nothing before it is redone")
@@ -906,10 +923,11 @@ class Main(QMainWindow):
                 return
             self.show_plan(self.plan)
         self.plan.backend = self.backend.currentData() or "codex"
+        self.plan.image_size = self.image_size.currentData() or P.DEFAULT_IMAGE_SIZE
         self.save_last()
         P.save_plan(self.plan)
         self.results.clear()
-        self.worker = Worker(self.plan.jobs, self.plan.backend)
+        self.worker = Worker(self.plan.jobs, self.plan.backend, self.plan.image_size)
         self.worker.progress.connect(self.on_progress)
         self.worker.finished_all.connect(self.on_done)
         self.go_btn.setEnabled(False)
